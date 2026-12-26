@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+rasterio
+geopandas
+pyproj
+scipy
+# only for kagera_settlement_growth.py (needs Python 3.11 or newer)
+zarr
+obstore
+requests

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.aux.xml
+*.gpkg-shm
+*.gpkg-wal
+~$*
+Thumbs.db
+desktop.ini
+
+# Earth Engine exports, too large for GitHub
+kagera_elevation.tif
+kagera_slope.tif
+kagera_satellite.tif
