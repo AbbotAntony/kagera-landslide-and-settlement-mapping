@@ -75,7 +75,6 @@ The map itself was laid out by hand in QGIS.
 - **Boundaries:** National Bureau of Statistics (NBS), Tanzania, 2022 Population and Housing Census.
 - **Site images:** Google Earth. Images © 2026 Airbus, CNES/Airbus, Maxar Technologies.
 - **Faults:** *Geology and Mineral Map of Tanzania*, 1:2,000,000 (BRGM, University of Dar es Salaam and Geological Survey of Tanzania).
-- **Map design:** Wang et al. (2026), [doi:10.1038/s43247-026-03492-1](https://doi.org/10.1038/s43247-026-03492-1).
 
 Data and images from others keep their owners' terms. Check those terms before you reuse them.
 
